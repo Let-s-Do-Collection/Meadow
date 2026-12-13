@@ -306,6 +306,6 @@
   "hud.meadow.camera.hint_flash": "空手§e[右击]§r：闪光",
   "hud.meadow.camera.hint_click": "空手§e[右击]§r：按下快门",
   "hud.meadow.camera.hint_timer": "§e[Shift 右击]§r：倒计时",
-  "hud.meadow.camera.hint_cancel": "§e[Shift 右击]§r: 取消",
+  "hud.meadow.camera.hint_cancel": "§e[Shift 右击]§r：取消",
   "block.meadow.photo_frame": "相框"
 }
