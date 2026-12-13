@@ -1,3 +1,13 @@
+[1.4.12]
+
+**Added**
+* The Cooking Pot can now cook the meat of other Let's Do mods: Bison, Cassowary, Turkey and Venison from WilderNature, Reindeer from Alpine Whispers, Mussel Meat from Beachparty and Bacon, Chicken Parts, Lamb Ham and Minced Beef from Farm & Charm. Just like vanilla meat, add salt and water to get 2 cooked pieces (thanks to 0xwink for the idea)
+
+**Changed**
+* Cooked Chicken, Cooked Beef, Cooked Buffalo Meat and Baked Potatoes from the Cooking Pot now give 2 pieces instead of 4, like all other meat and fish
+
+***
+
 [1.4.11]
 
 **Added**
