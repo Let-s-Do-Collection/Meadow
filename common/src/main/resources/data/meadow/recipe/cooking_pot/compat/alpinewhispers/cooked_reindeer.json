@@ -1,0 +1,34 @@
+{
+  "type": "meadow:cooking",
+  "ingredients": [
+    {
+      "item": "alpinewhispers:reindeer"
+    },
+    {
+      "tag": "c:salts"
+    }
+  ],
+  "liquid": {
+    "id": "meadow:water",
+    "amount": 1
+  },
+  "crafting_duration": 40,
+  "result": {
+    "id": "alpinewhispers:cooked_reindeer",
+    "count": 2
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "alpinewhispers"
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alpinewhispers"
+    }
+  ]
+}

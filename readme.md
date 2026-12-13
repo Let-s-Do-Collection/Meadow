@@ -119,6 +119,6 @@ The only acceptable reinvention of the wheel is a wheel of cheese.
 
 <p align="center">
   <a href="https://github.com/Let-s-Do-Collection/Let-s-Do-Collection">GitHub</a> •
-  <a href="https://discord.gg/ffwfbjhBHr">Discord</a> •
+  <a href="https://discord.gg/Jb2bgpYr">Discord</a> •
   <a href="https://www.patreon.com/c/u78595058">Patreon</a>
 </p>
