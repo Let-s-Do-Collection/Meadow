@@ -73,7 +73,6 @@
   "block.meadow.cooking_frame": "Cooking Frame",
   "block.meadow.goat_cheese_wheel": "Goat Cheese Wheel",
   "block.meadow.grain_cheese_wheel": "Grain Cheese Wheel",
-  "block.meadow.heart_patterned_window": "Heart Patterned Window",
   "block.meadow.jacquard_bed": "Jacquard Wool Bed",
   "block.meadow.jacquard_carpet": "Jacquard Wool Carpet",
   "block.meadow.jacquard_wool": "Jacquard Wool",
@@ -655,5 +654,13 @@
   "meadow.configuration.roastedBuffaloHamSaturation.tooltip": "Saturation given by Roasted Buffalo Ham, multiplied with its hunger points.",
   "meadow.configuration.roastedBuffaloHamEffectDuration.tooltip": "How long the effect of Roasted Buffalo Ham lasts in ticks. 20 ticks = 1 second.",
   "meadow.configuration.sausageWithCheeseNutrition.tooltip": "Hunger points restored by Buffalo Sausage with Cheese. 2 points = 1 drumstick.",
-  "meadow.configuration.sausageWithCheeseSaturation.tooltip": "Saturation given by Buffalo Sausage with Cheese, multiplied with its hunger points."
+  "meadow.configuration.sausageWithCheeseSaturation.tooltip": "Saturation given by Buffalo Sausage with Cheese, multiplied with its hunger points.",
+  "tag.item.meadow.bread": "Bread",
+  "tag.item.meadow.cheese": "Cheese",
+  "tag.item.meadow.cheese_wheels": "Cheese Wheels",
+  "tag.item.meadow.large_water_fill": "Water Buckets",
+  "tag.item.meadow.milk": "Milk Buckets",
+  "tag.item.meadow.pine_logs": "Pine Logs",
+  "tag.item.meadow.small_water_fill": "Water Bottles",
+  "tag.item.meadow.wooden_milk_bucket": "Wooden Milk Buckets"
 }

@@ -2,7 +2,7 @@
   "parent": "minecraft:recipes/root",
   "rewards": {
     "recipes": [
-      "meadow:mossy_limestone_bricks"
+      "meadow:mossy_limestone_bricks_from_vine"
     ]
   },
   "criteria": {
@@ -21,7 +21,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "meadow:mossy_limestone_bricks"
+        "recipe": "meadow:mossy_limestone_bricks_from_vine"
       }
     }
   },

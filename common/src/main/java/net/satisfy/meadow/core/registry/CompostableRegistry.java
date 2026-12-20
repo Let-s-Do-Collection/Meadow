@@ -16,6 +16,8 @@ public class CompostableRegistry {
         FoundationCompostables.register(0.5F, ObjectRegistry.CHEESE_SANDWICH);
         FoundationCompostables.register(0.5F, ObjectRegistry.CHEESE_ROLL);
         FoundationCompostables.register(0.5F, ObjectRegistry.CHEESE_STICK);
+        FoundationCompostables.register(1F, ObjectRegistry.CHEESECAKE);
+        FoundationCompostables.register(1F, ObjectRegistry.CHEESE_TART);
         FoundationCompostables.register(1F, ObjectRegistry.CHEESE_WHEEL);
         FoundationCompostables.register(1F, ObjectRegistry.WARPED_CHEESE_WHEEL);
         FoundationCompostables.register(1F, ObjectRegistry.AMETHYST_CHEESE_WHEEL);

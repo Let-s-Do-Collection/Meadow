@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "block": "meadow:climbing_rope",
+          "condition": "minecraft:block_state_property",
+          "properties": {
+            "part": "top"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "meadow:climbing_rope"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

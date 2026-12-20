@@ -1,3 +1,23 @@
+[1.4.13]
+
+**Added**
+* Meadow benches are now in the `meadow:benches` block tag (thanks to Takhr)
+* Cheesecakes and Cheese Tarts can be put into a Composter
+
+**Changed**
+* Updated the Brazilian Portuguese translation (thanks to Leirbag)
+* Reworked the Simplified Chinese translation (thanks to aspirin and 0xwink)
+
+**Fixed**
+* Firewood can be burned in furnaces again and burns for 14 items
+* Alpine Birch Logs and Leaves, Reclaimed Pine Planks, Stairs and Slabs, the Pine Bench, Sofas and Dresser, the Wheelbarrow, the Climbing Rope, the Doormat and all Meadow flowers now catch fire like their vanilla counterparts
+* Meadow wool and carpets now burn as easily as vanilla wool and carpets
+* Breaking a Climbing Rope drops it again instead of losing it
+* Meadow item tags now show a proper name in recipe viewers
+* The recipes for the Climbing Rope and Mossy Limestone Bricks now unlock in the recipe book
+
+***
+
 [1.4.12]
 
 **Added**

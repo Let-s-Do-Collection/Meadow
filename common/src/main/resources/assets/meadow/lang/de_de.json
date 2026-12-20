@@ -74,7 +74,6 @@
   "block.meadow.fondue_pot": "Caquelon",
   "block.meadow.goat_cheese_wheel": "Ziegenkäserad",
   "block.meadow.grain_cheese_wheel": "Weizenkäserad",
-  "block.meadow.heart_patterned_window": "Herzverziertes Fenster",
   "block.meadow.jacquard_bed": "Jacquardbett",
   "block.meadow.jacquard_carpet": "Jacquardteppich",
   "block.meadow.jacquard_wool": "Jacquardwolle",
@@ -655,5 +654,13 @@
   "meadow.configuration.roastedBuffaloHamSaturation.tooltip": "Sättigung von Geschmorter Büffelbraten, multipliziert mit den Hungerpunkten.",
   "meadow.configuration.roastedBuffaloHamEffectDuration.tooltip": "Wie lange der Effekt von Geschmorter Büffelbraten anhält, in Ticks. 20 Ticks = 1 Sekunde.",
   "meadow.configuration.sausageWithCheeseNutrition.tooltip": "Hungerpunkte, die Käse-Büffelwurst wiederherstellt. 2 Punkte = 1 Keule.",
-  "meadow.configuration.sausageWithCheeseSaturation.tooltip": "Sättigung von Käse-Büffelwurst, multipliziert mit den Hungerpunkten."
+  "meadow.configuration.sausageWithCheeseSaturation.tooltip": "Sättigung von Käse-Büffelwurst, multipliziert mit den Hungerpunkten.",
+  "tag.item.meadow.bread": "Brot",
+  "tag.item.meadow.cheese": "Käse",
+  "tag.item.meadow.cheese_wheels": "Käseräder",
+  "tag.item.meadow.large_water_fill": "Wassereimer",
+  "tag.item.meadow.milk": "Milcheimer",
+  "tag.item.meadow.pine_logs": "Kieferstämme",
+  "tag.item.meadow.small_water_fill": "Wasserflaschen",
+  "tag.item.meadow.wooden_milk_bucket": "Milch-Holzeimer"
 }
