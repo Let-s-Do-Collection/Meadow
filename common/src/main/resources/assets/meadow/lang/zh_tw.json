@@ -236,5 +236,13 @@
   "advancement.meadow.fondue.desc": "將麵包浸入融化的乳酪鍋中，品嘗濃郁風味",
   "item.meadow.highland_wooly_cow_spawn_egg": "高地牛生怪蛋",
   "item.meadow.umbra_wooly_cow_spawn_egg": "暗影牛生怪蛋",
-  "item.meadow.warped_wooly_cow_spawn_egg": "扭曲牛生怪蛋"
+  "item.meadow.warped_wooly_cow_spawn_egg": "扭曲牛生怪蛋",
+  "tag.item.meadow.bread": "麵包",
+  "tag.item.meadow.cheese": "乳酪",
+  "tag.item.meadow.cheese_wheels": "乳酪輪",
+  "tag.item.meadow.large_water_fill": "桶裝水",
+  "tag.item.meadow.milk": "桶裝牛奶",
+  "tag.item.meadow.pine_logs": "松木原木",
+  "tag.item.meadow.small_water_fill": "瓶裝水",
+  "tag.item.meadow.wooden_milk_bucket": "木桶裝的牛奶"
 }
