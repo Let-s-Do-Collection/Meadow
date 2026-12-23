@@ -306,5 +306,13 @@
   "hud.meadow.camera.hint_click": "空手§e[右键]§r：按下快门",
   "hud.meadow.camera.hint_timer": "§e[Shift + 右键]§r：倒计时",
   "hud.meadow.camera.hint_cancel": "§e[Shift + 右键]§r：取消",
-  "block.meadow.photo_frame": "相框"
+  "block.meadow.photo_frame": "相框",
+  "tag.item.meadow.bread": "面包",
+  "tag.item.meadow.cheese": "奶酪",
+  "tag.item.meadow.cheese_wheels": "奶酪轮",
+  "tag.item.meadow.large_water_fill": "水桶",
+  "tag.item.meadow.milk": "牛奶桶",
+  "tag.item.meadow.pine_logs": "松木原木",
+  "tag.item.meadow.small_water_fill": "水瓶",
+  "tag.item.meadow.wooden_milk_bucket": "木制水桶"
 }
